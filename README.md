@@ -4,7 +4,7 @@
 
 The first two fix everyday problems in banking, the field I know best. More are on the way, and not only for finance.
 
-[![ci](https://github.com/ibharatbhushan/practical-ai-apps/actions/workflows/ci.yml/badge.svg)](../../actions)
+[![ci](https://github.com/ibharatbhushan/everyday-ai-fixes/actions/workflows/ci.yml/badge.svg)](../../actions)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 
 ## The apps
@@ -19,8 +19,8 @@ The first two fix everyday problems in banking, the field I know best. More are 
 Needs Python 3.10 or later. Nothing to install.
 
 ```bash
-git clone https://github.com/ibharatbhushan/practical-ai-apps.git
-cd practical-ai-apps/apps/bank-variance-explainer
+git clone https://github.com/ibharatbhushan/everyday-ai-fixes.git
+cd everyday-ai-fixes/apps/bank-variance-explainer
 python app.py --draft sample_draft.json
 ```
 
