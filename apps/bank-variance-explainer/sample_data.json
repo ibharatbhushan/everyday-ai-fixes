@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "total": 5,
+  "note": "Synthetic data in the FDIC BankFind response format. Not a real bank."
+ },
+ "data": [
+  {
+   "data": {
+    "CERT": 0,
+    "NAME": "Example National Bank (synthetic)",
+    "REPDTE": "20260930",
+    "ASSET": 19110000,
+    "CHBAL": 1090000,
+    "SC": 3695000,
+    "LNLSNET": 13420000,
+    "DEP": 14390000,
+    "LIAB": 17308000,
+    "EQTOT": 1802000,
+    "INTINC": 738800,
+    "EINTEXP": 296100,
+    "NONII": 160300,
+    "NONIX": 363700,
+    "ELNATR": 55700,
+    "NETINC": 144300
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CERT": 0,
+    "NAME": "Example National Bank (synthetic)",
+    "REPDTE": "20260630",
+    "ASSET": 18710000,
+    "CHBAL": 1610000,
+    "SC": 3740000,
+    "LNLSNET": 12480000,
+    "DEP": 15120000,
+    "LIAB": 16920000,
+    "EQTOT": 1790000,
+    "INTINC": 481900,
+    "EINTEXP": 191300,
+    "NONII": 107100,
+    "NONIX": 240200,
+    "ELNATR": 24000,
+    "NETINC": 104900
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CERT": 0,
+    "NAME": "Example National Bank (synthetic)",
+    "REPDTE": "20260331",
+    "ASSET": 18450000,
+    "CHBAL": 1480000,
+    "SC": 3800000,
+    "LNLSNET": 12300000,
+    "DEP": 14980000,
+    "LIAB": 16690000,
+    "EQTOT": 1760000,
+    "INTINC": 238200,
+    "EINTEXP": 95000,
+    "NONII": 53100,
+    "NONIX": 119400,
+    "ELNATR": 11600,
+    "NETINC": 51300
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CERT": 0,
+    "NAME": "Example National Bank (synthetic)",
+    "REPDTE": "20251231",
+    "ASSET": 18280000,
+    "CHBAL": 1520000,
+    "SC": 3850000,
+    "LNLSNET": 12050000,
+    "DEP": 14850000,
+    "LIAB": 16555000,
+    "EQTOT": 1725000,
+    "INTINC": 937562,
+    "EINTEXP": 387285,
+    "NONII": 210346,
+    "NONIX": 472363,
+    "ELNATR": 45096,
+    "NETINC": 192336
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CERT": 0,
+    "NAME": "Example National Bank (synthetic)",
+    "REPDTE": "20250930",
+    "ASSET": 18000000,
+    "CHBAL": 1450000,
+    "SC": 3900000,
+    "LNLSNET": 11800000,
+    "DEP": 14600000,
+    "LIAB": 16310000,
+    "EQTOT": 1690000,
+    "INTINC": 698562,
+    "EINTEXP": 289886,
+    "NONII": 154546,
+    "NONIX": 350463,
+    "ELNATR": 33096,
+    "NETINC": 142136
+   },
+   "score": 0
+  }
+ ]
+}
