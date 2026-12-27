@@ -1,8 +1,8 @@
-# Practical AI Apps
+# Everyday AI Fixes
 
-**Small, working AI apps for real problems, at work and in everyday life.** Each one runs in about a minute, needs no API key to try, and checks the AI's work before anyone relies on it.
+**Everyday problems, fixed with small AI apps you can run yourself.** Each one runs in about a minute, needs no API key to try, and checks the AI's work before anyone relies on it.
 
-The first two come from banking, the field I know best. More are on the way, and not only for finance.
+The first two fix everyday problems in banking, the field I know best. More are on the way, and not only for finance.
 
 [![ci](https://github.com/ibharatbhushan/practical-ai-apps/actions/workflows/ci.yml/badge.svg)](../../actions)
 ![license](https://img.shields.io/badge/license-MIT-blue)
